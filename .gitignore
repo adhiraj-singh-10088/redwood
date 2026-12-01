@@ -1,0 +1,9 @@
+redwood
+/redwood.exe
+*.aof
+*.rdb
+*.test
+coverage.out
+*.prof
+.env
+.DS_Store
